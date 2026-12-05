@@ -21,5 +21,6 @@ mono_crash.*.json
 
 export_presets.cfg
 
-*/Docs-NTF/.obsidian/*
+/Docs-NTF/.obsidian/*
 
+/assets/Docs/Docs-NTF/.obsidian
